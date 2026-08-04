@@ -1,0 +1,177 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─── Users & Auth ────────────────────────────────────────────
+model User {
+  id            String         @id @default(cuid())
+  email         String         @unique
+  name          String?
+  image         String?
+  emailVerified DateTime?
+  role          Role           @default(USER)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  accounts      Account[]
+  sessions      Session[]
+  workspaces    WorkspaceUser[]
+  workflows     Workflow[]
+  executions    Execution[]
+  favorites     Favorite[]
+  marketplace   MarketplaceItem[]
+  usage         UsageRecord[]
+}
+
+enum Role {
+  USER
+  ADMIN
+  VERIFIED_CREATOR
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// ─── Workspaces ──────────────────────────────────────────────
+model Workspace {
+  id        String          @id @default(cuid())
+  name      String
+  slug      String          @unique
+  createdAt DateTime        @default(now())
+  updatedAt DateTime        @updatedAt
+  members   WorkspaceUser[]
+  workflows Workflow[]
+}
+
+model WorkspaceUser {
+  workspaceId String
+  userId      String
+  role        String  @default("member")
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@id([workspaceId, userId])
+}
+
+// ─── Workflows & Executions ──────────────────────────────────
+model Workflow {
+  id          String      @id @default(cuid())
+  slug        String      @unique
+  name        String
+  description String?
+  version     Int         @default(1)
+  definition  Json        // full Workflow graph (nodes + edges)
+  triggerType String      @default("manual")
+  cron        String?
+  active      Boolean     @default(true)
+  createdBy   String?
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+  user        User?       @relation(fields: [createdBy], references: [id], onDelete: SetNull)
+  workspaceId String?
+  workspace   Workspace?  @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  executions  Execution[]
+  favorites   Favorite[]
+}
+
+model Execution {
+  id          String   @id @default(cuid())
+  workflowId  String
+  workflow    Workflow @relation(fields: [workflowId], references: [id], onDelete: Cascade)
+  userId      String?
+  user        User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  status      String   @default("queued")
+  input       Json?
+  output      Json?
+  nodeResults Json?
+  logs        Json?
+  error       String?
+  durationMs  Int?
+  createdAt   DateTime @default(now())
+  finishedAt  DateTime?
+  @@index([workflowId])
+  @@index([status])
+}
+
+// ─── Template interactions ───────────────────────────────────
+model Favorite {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  templateId String
+  workflowId String?
+  workflow   Workflow? @relation(fields: [workflowId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  @@unique([userId, templateId])
+}
+
+// ─── Marketplace ─────────────────────────────────────────────
+model MarketplaceItem {
+  id          String   @id @default(cuid())
+  templateId  String   @unique
+  name        String
+  description String?
+  authorId    String
+  author      User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  verified    Boolean  @default(false)
+  rating      Float    @default(0)
+  ratingCount Int      @default(0)
+  downloads   Int      @default(0)
+  stars       Int      @default(0)
+  definition  Json     // full AutomationTemplate payload
+  category    String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  @@index([category])
+}
+
+// ─── Usage & monitoring ──────────────────────────────────────
+model UsageRecord {
+  id         String   @id @default(cuid())
+  userId     String?
+  user       User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  workflowId String?
+  executions Int      @default(0)
+  tokensUsed Int      @default(0)
+  creditsUsed Int     @default(0)
+  day        DateTime @default(now())
+  createdAt  DateTime @default(now())
+  @@index([userId, day])
+}
+
+// ─── API keys for SDK / programmatic access ──────────────────
+model ApiKey {
+  id        String   @id @default(cuid())
+  name      String
+  keyHash   String   @unique
+  userId    String
+  scopes    String   @default("read:workflows write:workflows")
+  createdAt DateTime @default(now())
+  lastUsed  DateTime?
+  revoked   Boolean  @default(false)
+}

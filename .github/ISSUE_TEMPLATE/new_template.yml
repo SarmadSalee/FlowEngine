@@ -1,0 +1,69 @@
+name: 📦 New Template
+description: Contribute a new automation template
+title: '[Template]: '
+labels: ['template', 'community']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing a template! Please make sure a template with the same slug doesn't already exist.
+        See `packages/core/src/templates/catalog.ts` for the shape and `docs/contributing.md`.
+  - type: input
+    id: name
+    attributes:
+      label: Template name
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Sales
+        - Marketing
+        - Customer Support
+        - HR
+        - Finance
+        - Legal
+        - Development
+        - Operations
+        - E-commerce
+        - Healthcare
+        - Education
+    validations:
+      required: true
+  - type: input
+    id: difficulty
+    attributes:
+      label: Difficulty
+      description: Beginner / Intermediate / Advanced
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow outline
+      description: List the nodes and connections (e.g. Webhook → AI → Email)
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Example prompt
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: Template includes all required metadata (inputs, outputs, error handling, rate limiting, retry, monitoring)
+          required: true
+        - label: Template has a runnable workflow graph
+          required: true
+        - label: I've run the unit tests locally
+          required: true

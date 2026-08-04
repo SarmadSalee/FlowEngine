@@ -1,0 +1,37 @@
+name: ✨ Feature Request
+description: Suggest a feature for FlowForge AI
+title: '[Feature]: '
+labels: ['enhancement', 'triage']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - New Template
+        - New Node Type
+        - Builder
+        - Marketplace
+        - AI Features
+        - Plugin System
+        - CLI / SDK / API
+        - Docs
+        - Other

@@ -1,0 +1,11 @@
+# Vercel deployment config for the web app
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "pnpm run build:web",
+  "outputDirectory": "apps/web/dist",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://your-api.example.com/api/$1" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

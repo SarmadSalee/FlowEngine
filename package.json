@@ -1,0 +1,39 @@
+{
+  "name": "flowforge-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FlowForge AI — The largest open-source collection of AI Automation Templates for businesses",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:web": "turbo run dev --filter=@flowforge/web",
+    "dev:api": "turbo run dev --filter=@flowforge/api",
+    "build": "turbo run build",
+    "build:web": "turbo run build --filter=@flowforge/web",
+    "build:api": "turbo run build --filter=@flowforge/api",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "db:generate": "turbo run db:generate --filter=@flowforge/api",
+    "db:migrate": "turbo run db:migrate --filter=@flowforge/api",
+    "db:push": "turbo run db:push --filter=@flowforge/api",
+    "db:studio": "turbo run db:studio --filter=@flowforge/api",
+    "seed": "turbo run seed --filter=@flowforge/api",
+    "clean": "turbo run clean && rimraf node_modules",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md,css}\"",
+    "changeset": "changeset"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.11",
+    "prettier": "^3.4.2",
+    "rimraf": "^6.0.1",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.3"
+  }
+}
