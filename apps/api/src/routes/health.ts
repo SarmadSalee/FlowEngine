@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import type { Request, Response } from 'express';
 import { prisma } from '../lib/prisma.js';
-import { countTemplates } from '@flowforge/core';
+import { countTemplates } from '@flowengine/core';
 
 export const healthRouter: Router = Router();
 
@@ -27,7 +27,7 @@ healthRouter.get('/meta', async (_req: Request, res: Response) => {
     prisma.execution.count().catch(() => 0),
   ]);
   res.json({
-    name: 'FlowForge AI',
+    name: 'FlowEngine AI',
     version: '0.1.0',
     templates: templateCount,
     executions: executionCount,

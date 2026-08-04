@@ -1,11 +1,11 @@
-import { FlowForge } from '@flowforge/sdk';
+import { FlowEngine } from '@flowengine/sdk';
 
 /**
  * Generate a workflow from natural language via the API.
  * Usage: npx tsx examples/generate-workflow.ts
  */
 async function main() {
-  const ff = new FlowForge({ apiUrl: process.env.FLOWFORGE_URL ?? 'http://localhost:4000' });
+  const ff = new FlowEngine({ apiUrl: process.env.FLOWENGINE_URL ?? 'http://localhost:4000' });
 
   const request =
     process.argv[2] ?? 'Automatically reply to customer emails and save leads into HubSpot';

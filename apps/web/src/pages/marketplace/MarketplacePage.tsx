@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Shell } from '@/components/ui/shell';
 import { TemplateCard } from '@/components/templates/TemplateCard';
 import { useTemplates } from '@/lib/queries';
-import { CATEGORIES } from '@flowforge/core';
+import { CATEGORIES } from '@flowengine/core';
 import { formatNumber } from '@/lib/utils';
 
 const filters = [
@@ -28,7 +28,7 @@ export function MarketplacePage() {
         <div>
           <h1 className="text-3xl font-bold tracking-tight">Community Marketplace</h1>
           <p className="mt-2 text-muted-foreground">
-            Templates published and rated by the FlowForge community. Star your favorites, download what works.
+            Templates published and rated by the flowengine community. Star your favorites, download what works.
           </p>
         </div>
         <button className="inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90">

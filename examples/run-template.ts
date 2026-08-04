@@ -1,11 +1,11 @@
-import { FlowForge } from '@flowforge/sdk';
+import { FlowEngine } from '@flowengine/sdk';
 
 /**
  * Run a catalog template with inputs via the SDK.
  * Usage: npx tsx examples/run-template.ts
  */
 async function main() {
-  const ff = new FlowForge({ apiUrl: process.env.FLOWFORGE_URL ?? 'http://localhost:4000' });
+  const ff = new FlowEngine({ apiUrl: process.env.FLOWENGINE_URL ?? 'http://localhost:4000' });
 
   const slug = process.argv[2] ?? 'blog-generator';
   console.log(`→ Running template: ${slug}`);

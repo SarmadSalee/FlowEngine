@@ -1,6 +1,6 @@
 # Enterprise Edition
 
-FlowForge AI is **100% open source**. The Enterprise Edition is a set of
+FlowEngine AI is **100% open source**. The Enterprise Edition is a set of
 services and premium features around the open-source core.
 
 ## What's included
@@ -26,5 +26,5 @@ services and premium features around the open-source core.
 
 ## How to get it
 
-Contact us via [enterprise@flowforge.dev](mailto:enterprise@flowforge.dev) or
+Contact us via [enterprise@flowengine.dev](mailto:enterprise@flowengine.dev) or
 open a discussion on GitHub. Proceeds fund the open-source project.

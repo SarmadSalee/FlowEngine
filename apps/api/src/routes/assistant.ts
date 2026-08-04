@@ -1,12 +1,12 @@
 import { Router } from 'express';
 import type { Request, Response } from 'express';
-import { resolveProvider, templates, type AiProviderName } from '@flowforge/core';
+import { resolveProvider, templates, type AiProviderName } from '@flowengine/core';
 import { config } from '../config/index.js';
 import { logger } from '../lib/logger.js';
 
 export const assistantRouter: Router = Router();
 
-const SYSTEM_PROMPT = `You are the FlowForge AI assistant. You help users understand and use FlowForge AI, an
+const SYSTEM_PROMPT = `You are the FlowEngine AI assistant. You help users understand and use FlowEngine AI, an
 open-source collection of AI automation templates.
 
 You can answer questions about:

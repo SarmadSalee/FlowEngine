@@ -1,5 +1,5 @@
 /**
- * FlowForge AI — AI provider abstraction.
+ * flowengine AI — AI provider abstraction.
  *
  * Supports OpenAI, Anthropic (Claude), Google (Gemini), DeepSeek, and
  * OpenRouter through a single `AiProvider` interface. Providers are
@@ -156,8 +156,8 @@ export class OpenRouterProvider implements AiProvider {
       headers: {
         'Content-Type': 'application/json',
         Authorization: `Bearer ${this.config.apiKey}`,
-        'HTTP-Referer': 'https://flowforge.dev',
-        'X-Title': 'FlowForge AI',
+        'HTTP-Referer': 'https://flowengine.dev',
+        'X-Title': 'flowengine AI',
       },
       body: JSON.stringify({
         model: this.config.model ?? this.defaultModel,

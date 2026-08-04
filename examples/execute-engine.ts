@@ -1,4 +1,4 @@
-import { createEngine } from '@flowforge/core';
+import { createEngine } from '@flowengine/core';
 
 /**
  * Execute a workflow directly with the engine — no server required.

@@ -1,8 +1,8 @@
 {
-  "name": "@flowforge/api",
+  "name": "@flowengine/api",
   "version": "0.1.0",
   "private": true,
-  "description": "FlowForge AI — REST API (Express + Prisma + Better Auth)",
+  "description": "flowengine AI — REST API (Express + Prisma + Better Auth)",
   "license": "MIT",
   "type": "module",
   "main": "dist/index.js",
@@ -21,7 +21,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@flowforge/core": "workspace:*",
+    "@flowengine/core": "workspace:*",
     "@prisma/client": "^6.1.0",
     "better-auth": "^1.1.14",
     "cors": "^2.8.5",

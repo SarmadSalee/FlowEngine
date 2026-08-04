@@ -4,7 +4,7 @@ import { Shell } from '@/components/ui/shell';
 const testimonials = [
   {
     quote:
-      'We replaced a 40-hour-per-week manual lead follow-up process with one FlowForge template. Reply rates tripled.',
+      'We replaced a 40-hour-per-week manual lead follow-up process with one flowengine template. Reply rates tripled.',
     name: 'Maya Chen',
     role: 'Head of Growth · SaaScelerate',
     initials: 'MC',
@@ -18,7 +18,7 @@ const testimonials = [
   },
   {
     quote:
-      'I run an automation agency and every client project starts from a FlowForge template. It is my entire onboarding.',
+      'I run an automation agency and every client project starts from a flowengine template. It is my entire onboarding.',
     name: 'Sofia Reyes',
     role: 'Founder · AutoPilot Studio',
     initials: 'SR',

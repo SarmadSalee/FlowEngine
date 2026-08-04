@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import type { Request, Response } from 'express';
-import { createEngine, validateWorkflow, type Workflow, type ExecutionResult, type WorkflowNode, type NodeExecuteContext } from '@flowforge/core';
+import { createEngine, validateWorkflow, type Workflow, type ExecutionResult, type WorkflowNode, type NodeExecuteContext } from '@flowengine/core';
 import { prisma } from '../lib/prisma.js';
 import { logger } from '../lib/logger.js';
 import { config } from '../config/index.js';

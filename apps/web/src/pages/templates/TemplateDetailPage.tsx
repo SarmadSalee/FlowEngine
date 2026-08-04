@@ -25,7 +25,7 @@ import { Separator } from '@/components/ui/separator';
 import { useTemplate, useRunTemplate } from '@/lib/queries';
 import { formatNumber } from '@/lib/utils';
 import { getCategoryIcon } from '@/lib/categories';
-import type { AutomationTemplate } from '@flowforge/core';
+import type { AutomationTemplate } from '@flowengine/core';
 
 function StatRow({ label, value }: { label: string; value: string }) {
   return (
@@ -379,7 +379,7 @@ export function TemplateDetailPage() {
 
           <div className="rounded-lg border bg-card/50 p-4 text-center text-xs text-muted-foreground">
             Own the implementation? {' '}
-            <a href="https://github.com/flowforge-ai/flowforge" target="_blank" rel="noreferrer" className="text-primary hover:underline">
+            <a href="https://github.com/flowengine-ai/flowengine" target="_blank" rel="noreferrer" className="text-primary hover:underline">
               View source
             </a>{' '}
             or{' '}

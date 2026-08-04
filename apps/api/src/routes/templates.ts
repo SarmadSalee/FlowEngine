@@ -8,9 +8,9 @@ import {
   getCategoryCounts,
   searchTemplates,
   templates,
-} from '@flowforge/core';
-import { createEngine } from '@flowforge/core';
-import { resolveProvider } from '@flowforge/core';
+} from '@flowengine/core';
+import { createEngine } from '@flowengine/core';
+import { resolveProvider } from '@flowengine/core';
 import { config } from '../config/index.js';
 import { logger } from '../lib/logger.js';
 import { prisma } from '../lib/prisma.js';

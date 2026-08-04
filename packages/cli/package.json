@@ -1,11 +1,11 @@
 {
-  "name": "@flowforge/cli",
+  "name": "@flowengine/cli",
   "version": "0.1.0",
-  "description": "FlowForge AI CLI — install and run templates from the terminal",
+  "description": "flowengine AI CLI — install and run templates from the terminal",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "flowforge": "./dist/index.js"
+    "flowengine": "./dist/index.js"
   },
   "exports": {
     ".": "./dist/index.js"
@@ -19,7 +19,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@flowforge/sdk": "workspace:*"
+    "@flowengine/sdk": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^22.10.5",

@@ -2,7 +2,7 @@
 
 ## General
 
-**Is FlowForge AI really free?**
+**Is FlowEngine AI really free?**
 Yes. MIT-licensed and self-hostable. Revenue comes from optional services:
 managed hosting, consulting, custom automation, enterprise support, training.
 

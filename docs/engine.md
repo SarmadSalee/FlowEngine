@@ -66,7 +66,7 @@ Every execution produces:
 ## Using the engine directly
 
 ```ts
-import { createEngine } from '@flowforge/core';
+import { createEngine } from '@flowengine/core';
 
 const engine = createEngine({
   env: { OPENAI_API_KEY: 'sk-...' },

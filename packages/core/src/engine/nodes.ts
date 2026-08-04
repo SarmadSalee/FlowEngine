@@ -1,5 +1,5 @@
 /**
- * FlowForge AI — Node registry.
+ * flowengine AI — Node registry.
  *
  * Declarative metadata for every node type available in the visual Template
  * Builder. Drives the palette, property panels, and validation in both the

@@ -5,7 +5,7 @@ import { Shell } from '@/components/ui/shell';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { TemplateCard } from '@/components/templates/TemplateCard';
-import { CATEGORIES } from '@flowforge/core';
+import { CATEGORIES } from '@flowengine/core';
 import { useTemplates } from '@/lib/queries';
 
 const sortOptions = [

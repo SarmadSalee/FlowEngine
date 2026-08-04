@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { api, type TemplateListParams } from '@/lib/api';
-import type { AutomationTemplate } from '@flowforge/core';
+import type { AutomationTemplate } from '@flowengine/core';
 
 export function useTemplates(params: TemplateListParams = {}) {
   return useQuery({
@@ -75,7 +75,7 @@ export function useMeta() {
   return useQuery({
     queryKey: ['meta'],
     queryFn: () => api.meta.get(),
-    placeholderData: { templates: 49, executions: 12000, name: 'FlowForge AI', version: '0.1.0' },
+    placeholderData: { templates: 49, executions: 12000, name: 'FlowEngine AI', version: '0.1.0' },
   });
 }
 

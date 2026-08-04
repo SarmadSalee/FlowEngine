@@ -1,7 +1,7 @@
 /**
- * FlowForge AI — Plugin system.
+ * flowengine AI — Plugin system.
  *
- * Plugins let the community extend FlowForge with custom node types,
+ * Plugins let the community extend flowengine with custom node types,
  * executors, and provider integrations. A plugin is a plain object with a
  * name and registration hooks.
  */
@@ -18,7 +18,7 @@ export interface PluginContext {
   env: (name: string) => string | undefined;
 }
 
-export interface FlowForgePlugin {
+export interface flowenginePlugin {
   name: string;
   version?: string;
   description?: string;
@@ -26,7 +26,7 @@ export interface FlowForgePlugin {
 }
 
 export interface PluginManager {
-  register(plugin: FlowForgePlugin): Promise<void>;
+  register(plugin: flowenginePlugin): Promise<void>;
   get<T>(pluginName: string): unknown;
   list(): string[];
 }

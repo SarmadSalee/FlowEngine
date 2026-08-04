@@ -1,5 +1,5 @@
 /**
- * FlowForge AI — Natural-language workflow generator.
+ * flowengine AI — Natural-language workflow generator.
  *
  * Given a natural-language request, an LLM produces a structured workflow
  * definition (nodes + edges + config + prompts). The generator parses and
@@ -46,7 +46,7 @@ const generatedWorkflowSchema = z.object({
   variables: z.record(z.unknown()).optional(),
 });
 
-const SYSTEM_PROMPT = `You are FlowForge AI, an automation workflow architect. You convert natural-language
+const SYSTEM_PROMPT = `You are flowengine AI, an automation workflow architect. You convert natural-language
 automation requests into valid JSON workflow definitions.
 
 Node types available:

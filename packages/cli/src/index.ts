@@ -1,25 +1,25 @@
 #!/usr/bin/env node
 /**
- * FlowForge AI CLI.
+ * flowengine AI CLI.
  *
  * Commands:
- *   flowforge login <url>             Point the CLI at a FlowForge instance
- *   flowforge templates [category]    List templates
- *   flowforge install <slug>          Install a template as a workflow
- *   flowforge run <slug> [--key=val]  Run a template with inputs
- *   flowforge list                    List workflows
- *   flowforge help                    Show help
+ *   flowengine login <url>             Point the CLI at a flowengine instance
+ *   flowengine templates [category]    List templates
+ *   flowengine install <slug>          Install a template as a workflow
+ *   flowengine run <slug> [--key=val]  Run a template with inputs
+ *   flowengine list                    List workflows
+ *   flowengine help                    Show help
  */
 
-import { FlowForge } from '@flowforge/sdk';
+import { FlowEngine } from '@flowengine/sdk';
 
 const args = process.argv.slice(2);
 const command = args[0] ?? 'help';
 
-const apiUrl = process.env.FLOWFORGE_URL ?? 'http://localhost:4000';
-const apiKey = process.env.FLOWFORGE_API_KEY;
+const apiUrl = process.env.FLOWENGINE_URL ?? 'http://localhost:4000';
+const apiKey = process.env.FLOWENGINE_API_KEY;
 
-const client = new FlowForge({ apiUrl, apiKey });
+const client = new FlowEngine({ apiUrl, apiKey });
 
 function parseKeyValues(rest: string[]): Record<string, unknown> {
   const out: Record<string, unknown> = {};
@@ -40,8 +40,8 @@ async function main() {
   switch (command) {
     case 'login': {
       const url = args[1] ?? apiUrl;
-      console.log(`FlowForge CLI pointing at ${url}`);
-      console.log('Set FLOWFORGE_URL and FLOWFORGE_API_KEY to persist.');
+      console.log(`flowengine CLI pointing at ${url}`);
+      console.log('Set FLOWENGINE_URL and FLOWENGINE_API_KEY to persist.');
       break;
     }
 
@@ -59,7 +59,7 @@ async function main() {
     case 'install': {
       const slug = args[1];
       if (!slug) {
-        console.error('Usage: flowforge install <template-slug> [--name <name>]');
+        console.error('Usage: flowengine install <template-slug> [--name <name>]');
         process.exit(1);
       }
       const rest = args.slice(2);
@@ -86,14 +86,14 @@ async function main() {
       console.log(`  slug:    ${(workflow as unknown as { slug?: string }).slug ?? template.workflow.slug}`);
       console.log(`  nodes:   ${template.workflow.nodes.length}`);
       console.log(`  edges:   ${template.workflow.edges.length}`);
-      console.log(`  run it:  flowforge run ${slug} --key=value`);
+      console.log(`  run it:  flowengine run ${slug} --key=value`);
       break;
     }
 
     case 'run': {
       const slug = args[1];
       if (!slug) {
-        console.error('Usage: flowforge run <template-slug> [--key=value ...]');
+        console.error('Usage: flowengine run <template-slug> [--key=value ...]');
         process.exit(1);
       }
       const payload = parseKeyValues(args.slice(2));
@@ -122,19 +122,19 @@ async function main() {
 
     case 'help':
     default:
-      console.log(`FlowForge AI CLI
+      console.log(`flowengine AI CLI
 
 Usage:
-  flowforge templates [category]         List templates
-  flowforge install <slug> [--name]      Install a template as a workflow
-  flowforge run <slug> --key=value       Run a template
-  flowforge list                         List workflows
-  flowforge login <url>                  Point CLI at an instance
-  flowforge help                         Show this help
+  flowengine templates [category]         List templates
+  flowengine install <slug> [--name]      Install a template as a workflow
+  flowengine run <slug> --key=value       Run a template
+  flowengine list                         List workflows
+  flowengine login <url>                  Point CLI at an instance
+  flowengine help                         Show this help
 
 Environment:
-  FLOWFORGE_URL      API base URL (default http://localhost:4000)
-  FLOWFORGE_API_KEY  Optional API key
+  FLOWENGINE_URL      API base URL (default http://localhost:4000)
+  FLOWENGINE_API_KEY  Optional API key
 `);
   }
 }

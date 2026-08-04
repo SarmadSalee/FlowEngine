@@ -1,6 +1,6 @@
-# FlowForge AI Roadmap
+# FlowEngine AI Roadmap
 
-The public roadmap for FlowForge AI. Priorities are set by community feedback —
+The public roadmap for FlowEngine AI. Priorities are set by community feedback —
 open an issue to propose or vote on a feature.
 
 ## 🚀 Now (v0.1 — foundation)
@@ -14,7 +14,7 @@ open an issue to propose or vote on a feature.
 - [x] Docker + CI/CD (GitHub Actions)
 - [x] Better Auth (email/password + OAuth-ready)
 - [x] Prisma migrations + tests for routes
-- [x] CLI (`flowforge install <template>`)
+- [x] CLI (`flowengine install <template>`)
 
 ## 🗓️ Q1 2026 — Community flywheel
 
@@ -22,7 +22,7 @@ open an issue to propose or vote on a feature.
 - Template contribution harness (scaffold + validation + preview)
 - Webhooks → built-in signatures & replay queue
 - Usage billing metering (tokens/credits per workspace)
-- MCP server for FlowForge (let Claude/ChatGPT control workflows)
+- MCP server for flowengine (let Claude/ChatGPT control workflows)
 
 ## 🗓️ Q2 2026 — AI Agents
 

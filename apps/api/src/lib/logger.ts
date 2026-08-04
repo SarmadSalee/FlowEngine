@@ -4,7 +4,7 @@ import { config } from '../config/index.js';
 
 export const logger = pino({
   level: config.nodeEnv === 'production' ? 'info' : 'debug',
-  base: { service: 'flowforge-api' },
+  base: { service: 'flowengine-api' },
   transport:
     config.nodeEnv === 'development'
       ? { target: 'pino-pretty', options: { colorize: true } }

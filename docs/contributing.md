@@ -1,4 +1,4 @@
-# Contributing to FlowForge AI
+# Contributing to FlowEngine AI
 
 Thanks for helping build the largest open-source collection of AI automation templates! 🚀
 

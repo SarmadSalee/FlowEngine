@@ -51,9 +51,9 @@ Or open **Dashboard → Generate with AI** in the web app.
 ## 6. Use the SDK
 
 ```ts
-import { FlowForge } from '@flowforge/sdk';
+import { flowengine } from '@flowengine/sdk';
 
-const ff = new FlowForge({ apiUrl: 'http://localhost:4000' });
+const ff = new flowengine({ apiUrl: 'http://localhost:4000' });
 const result = await ff.runWorkflow({
   templateSlug: 'invoice-generator',
   payload: { client_name: 'Acme', line_items: [{ desc: 'Setup', qty: 1, price: 120 }] },

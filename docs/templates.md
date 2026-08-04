@@ -1,6 +1,6 @@
 # Template Format
 
-Every FlowForge template is a TypeScript object in
+Every flowengine template is a TypeScript object in
 `packages/core/src/templates/catalog.ts` (or a JSON file in `templates/`).
 
 ## Full contract
@@ -86,7 +86,7 @@ toTemplate({
 The catalog tests enforce the full contract for every template:
 
 ```bash
-pnpm --filter @flowforge/core test
+pnpm --filter @flowengine/core test
 ```
 
 ## JSON templates (community)

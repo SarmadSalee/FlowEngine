@@ -16,7 +16,7 @@ const features = [
   {
     icon: Sparkles,
     title: 'Natural-language generation',
-    description: 'Describe an automation in plain English and FlowForge generates the nodes, prompts, and API calls for you.',
+    description: 'Describe an automation in plain English and flowengine generates the nodes, prompts, and API calls for you.',
   },
   {
     icon: Store,

@@ -1,7 +1,7 @@
 {
-  "name": "@flowforge/core",
+  "name": "@flowengine/core",
   "version": "0.1.0",
-  "description": "FlowForge AI — shared types, automation engine, AI provider adapters, and template catalog",
+  "description": "flowengine AI — shared types, automation engine, AI provider adapters, and template catalog",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",

@@ -19,7 +19,7 @@ import {
   type WorkflowNode,
   type WorkflowEdge,
   type NodeType,
-} from '@flowforge/core';
+} from '@flowengine/core';
 import { cn } from '@/lib/utils';
 
 type UiNode = WorkflowNode & { configEditable: Record<string, string> };

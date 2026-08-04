@@ -1,4 +1,4 @@
-# FlowForge AI — Architecture
+# FlowEngine AI — Architecture
 
 ## System overview
 
@@ -17,7 +17,7 @@
 └────────────┬───────────────┘
              │  domain logic
 ┌────────────▼───────────────┐
-│      @flowforge/core       │   shared, framework-free
+│      @flowengine/core       │   shared, framework-free
 │  Automation Engine         │
 │  AI provider adapters      │
 │  Template catalog          │

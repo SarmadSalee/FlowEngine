@@ -25,7 +25,7 @@ export function OpenSourceStats() {
           >
             <h2 className="text-3xl font-bold tracking-tight md:text-4xl">100% open source. Forever.</h2>
             <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-              MIT-licensed, self-hostable, and community-owned. FlowForge AI will never be paywalled.
+              MIT-licensed, self-hostable, and community-owned. FlowEngine AI will never be paywalled.
             </p>
           </motion.div>
           <div className="relative mt-10 grid grid-cols-2 gap-6 md:grid-cols-4">

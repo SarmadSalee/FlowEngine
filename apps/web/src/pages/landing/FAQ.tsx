@@ -5,7 +5,7 @@ import { Shell } from '@/components/ui/shell';
 
 const faqs = [
   {
-    q: 'Is FlowForge AI really free?',
+    q: 'Is FlowEngine AI really free?',
     a: 'Yes. The entire project is MIT-licensed and self-hostable with Docker. Revenue comes from optional managed hosting, consulting, custom automation development, and enterprise support.',
   },
   {

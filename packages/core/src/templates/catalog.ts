@@ -1,5 +1,5 @@
 /**
- * FlowForge AI — Template catalog.
+ * flowengine AI — Template catalog.
  *
  * Every template carries the full metadata contract:
  * description, industry, difficulty, time saved, ROI, required APIs, model,
@@ -102,7 +102,7 @@ export const templates: AutomationTemplate[] = [
     monitoring: { alerts: true, metrics: ['reply_rate', 'delivery_rate', 'open_rate'], logs: true },
     diagram: ['Trigger → Enrich Lead → AI Compose → Send Email → Log to CRM → Schedule Follow-up'],
     verified: true,
-    author: 'FlowForge Team',
+    author: 'flowengine Team',
     tags: ['sales', 'outreach', 'email', 'crm'],
     workflow: {
       id: 'wf-lead-follow-up',
@@ -167,7 +167,7 @@ export const templates: AutomationTemplate[] = [
     retryStrategy: { maxAttempts: 2, initialDelayMs: 500, maxDelayMs: 5000 },
     monitoring: { alerts: false, metrics: ['tokens_used', 'generations'], logs: true },
     verified: true,
-    author: 'FlowForge Team',
+    author: 'flowengine Team',
     tags: ['sales', 'outreach', 'cold-email'],
     workflow: {
       id: 'wf-cold-email-generator',
@@ -458,7 +458,7 @@ export const templates: AutomationTemplate[] = [
     retryStrategy: { maxAttempts: 3, initialDelayMs: 500, maxDelayMs: 10000 },
     monitoring: { alerts: false, metrics: ['tokens_used', 'word_count'], logs: true },
     verified: true,
-    author: 'FlowForge Team',
+    author: 'flowengine Team',
     tags: ['marketing', 'content', 'seo', 'blog'],
     workflow: {
       id: 'wf-blog-generator',
@@ -751,7 +751,7 @@ export const templates: AutomationTemplate[] = [
     retryStrategy: { maxAttempts: 3, initialDelayMs: 500, maxDelayMs: 10000 },
     monitoring: { alerts: true, metrics: ['resolution_rate', 'tokens_used'], logs: true },
     verified: true,
-    author: 'FlowForge Team',
+    author: 'flowengine Team',
     tags: ['support', 'chatbot', 'llm'],
     workflow: {
       id: 'wf-ai-chatbot',
@@ -1676,7 +1676,7 @@ export const templates: AutomationTemplate[] = [
     retryStrategy: { maxAttempts: 3, initialDelayMs: 1000, maxDelayMs: 15000 },
     monitoring: { alerts: true, metrics: ['bugs_found', 'review_time'], logs: true },
     verified: true,
-    author: 'FlowForge Team',
+    author: 'flowengine Team',
     tags: ['dev', 'code-review', 'github'],
     workflow: {
       id: 'wf-code-review',

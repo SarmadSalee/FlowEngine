@@ -36,7 +36,7 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground"
         >
-          FlowForge AI gives developers, agencies, and companies 50+ production-ready automation
+          FlowEngine AI gives developers, agencies, and companies 50+ production-ready automation
           templates — drag, drop, connect your tools, and let AI do the repetitive work.
         </motion.p>
 

@@ -1,5 +1,5 @@
 import { PrismaClient } from '@prisma/client';
-import { templates } from '@flowforge/core';
+import { templates } from '@flowengine/core';
 
 const prisma = new PrismaClient();
 
@@ -8,11 +8,11 @@ async function main() {
 
   // Seed a demo user
   const admin = await prisma.user.upsert({
-    where: { email: 'admin@flowforge.dev' },
+    where: { email: 'admin@flowengine.dev' },
     update: {},
     create: {
-      email: 'admin@flowforge.dev',
-      name: 'FlowForge Admin',
+      email: 'admin@flowengine.dev',
+      name: 'flowengine Admin',
       role: 'ADMIN',
     },
   });

@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { Link } from 'react-router-dom';
 import { Star, Download, Clock, ArrowRight, BadgeCheck } from 'lucide-react';
-import type { AutomationTemplate } from '@flowforge/core';
+import type { AutomationTemplate } from '@flowengine/core';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardFooter } from '@/components/ui/card';
 import { formatNumber } from '@/lib/utils';

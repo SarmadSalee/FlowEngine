@@ -1,5 +1,5 @@
 /**
- * FlowForge AI — Automation Engine.
+ * flowengine AI — Automation Engine.
  *
  * A typed, pluggable workflow execution engine. Nodes are executed in
  * topological order with built-in support for retries, rate limiting,

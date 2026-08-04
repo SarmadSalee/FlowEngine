@@ -46,7 +46,7 @@ vi.mock('../routes/auth.js', async () => {
 
 import { prisma } from '../lib/prisma.js';
 import { createApp } from '../app.js';
-import { templates } from '@flowforge/core';
+import { templates } from '@flowengine/core';
 
 const app = createApp();
 const blogSlug = 'blog-generator';

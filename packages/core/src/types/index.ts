@@ -1,5 +1,5 @@
 /**
- * FlowForge AI — Core domain types.
+ * flowengine AI — Core domain types.
  *
  * These types describe the full automation domain:
  * workflows, nodes, templates, execution, marketplace, and AI generation.

@@ -26,7 +26,7 @@ importers:
 
   apps/api:
     dependencies:
-      '@flowforge/core':
+      '@flowengine/core':
         specifier: workspace:*
         version: link:../../packages/core
       '@prisma/client':
@@ -87,10 +87,10 @@ importers:
 
   apps/web:
     dependencies:
-      '@flowforge/core':
+      '@flowengine/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@flowforge/sdk':
+      '@flowengine/sdk':
         specifier: workspace:*
         version: link:../../sdk
       '@radix-ui/react-avatar':
@@ -196,7 +196,7 @@ importers:
 
   packages/cli:
     dependencies:
-      '@flowforge/sdk':
+      '@flowengine/sdk':
         specifier: workspace:*
         version: link:../../sdk
     devDependencies:
@@ -234,7 +234,7 @@ importers:
 
   sdk:
     dependencies:
-      '@flowforge/core':
+      '@flowengine/core':
         specifier: workspace:*
         version: link:../packages/core
     devDependencies:

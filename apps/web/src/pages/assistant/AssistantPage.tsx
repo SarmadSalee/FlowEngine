@@ -14,7 +14,7 @@ interface Message {
 const suggestions = [
   'Find a template to follow up with leads',
   'How do I automate invoice generation?',
-  'What AI providers does FlowForge support?',
+  'What AI providers does flowengine support?',
   'Generate a workflow for customer email replies',
 ];
 
@@ -63,7 +63,7 @@ export function AssistantPage() {
                   <span className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 to-fuchsia-500">
                     <Bot className="h-7 w-7 text-white" />
                   </span>
-                  <p className="font-medium">Ask me anything about FlowForge</p>
+                  <p className="font-medium">Ask me anything about flowengine</p>
                   <p className="mt-1 max-w-sm text-sm text-muted-foreground">
                     I can find the right template, explain how to build a workflow, or design an automation for you.
                   </p>

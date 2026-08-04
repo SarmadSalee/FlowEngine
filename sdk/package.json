@@ -1,7 +1,7 @@
 {
-  "name": "@flowforge/sdk",
+  "name": "@flowengine/sdk",
   "version": "0.1.0",
-  "description": "FlowForge AI — TypeScript SDK for the REST API",
+  "description": "flowengine AI — TypeScript SDK for the REST API",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
@@ -22,7 +22,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@flowforge/core": "workspace:*"
+    "@flowengine/core": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^22.10.5",

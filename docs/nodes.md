@@ -1,6 +1,6 @@
 # Custom Node Guide
 
-This guide explains how to build a **new node type** in the FlowForge engine.
+This guide explains how to build a **new node type** in the flowengine engine.
 
 ## 1. Add the node definition
 

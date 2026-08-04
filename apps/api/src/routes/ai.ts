@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import type { Request, Response } from 'express';
-import { generateWorkflowFromPrompt, resolveProvider } from '@flowforge/core';
+import { generateWorkflowFromPrompt, resolveProvider } from '@flowengine/core';
 import { config } from '../config/index.js';
 import { logger } from '../lib/logger.js';
 

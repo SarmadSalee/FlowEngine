@@ -1,9 +1,9 @@
-import { FlowForge } from '@flowforge/sdk';
-import type { AutomationTemplate, ExecutionResult, Workflow, UsageStats } from '@flowforge/core';
+import { FlowEngine } from '@flowengine/sdk';
+import type { AutomationTemplate, ExecutionResult, Workflow, UsageStats } from '@flowengine/core';
 
 const apiUrl = (import.meta.env.VITE_API_URL as string | undefined) ?? '/api';
 
-export const client = new FlowForge({ apiUrl });
+export const client = new FlowEngine({ apiUrl });
 
 export interface TemplateListParams {
   category?: string;

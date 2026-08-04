@@ -1,5 +1,5 @@
 name: 🐛 Bug Report
-description: Report a bug in FlowForge AI
+description: Report a bug in flowengine AI
 title: '[Bug]: '
 labels: ['bug', 'triage']
 body:
@@ -33,7 +33,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: FlowForge version
+      label: flowengine version
       description: e.g. 0.1.0, commit SHA
   - type: dropdown
     id: area

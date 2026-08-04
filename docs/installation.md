@@ -9,8 +9,8 @@
 ## Manual install
 
 ```bash
-git clone https://github.com/flowforge-ai/flowforge.git
-cd flowforge
+git clone https://github.com/flowengine-ai/flowengine.git
+cd flowengine
 pnpm install
 cp .env.example .env
 ```
@@ -18,7 +18,7 @@ cp .env.example .env
 Edit `.env`:
 
 ```env
-DATABASE_URL="postgresql://flowforge:flowforge@localhost:5432/flowforge?schema=public"
+DATABASE_URL="postgresql://flowengine:flowengine@localhost:5432/flowengine?schema=public"
 OPENAI_API_KEY="sk-..."          # at least one AI provider
 BETTER_AUTH_SECRET="<32+ random chars>"
 ```

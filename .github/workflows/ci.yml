@@ -42,7 +42,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm run test
         env:
-          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/flowforge
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/flowengine
       - uses: actions/upload-artifact@v4
         if: always()
         with:

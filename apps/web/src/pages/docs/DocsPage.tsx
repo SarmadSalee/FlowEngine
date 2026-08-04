@@ -11,7 +11,7 @@ const docs = [
     title: 'Installation',
     content: [
       ['Prerequisites', 'Node.js 20+, pnpm 9+, PostgreSQL 16, Docker (optional).'],
-      ['1. Clone', 'git clone https://github.com/flowforge-ai/flowforge.git && cd flowforge'],
+      ['1. Clone', 'git clone https://github.com/flowengine-ai/flowengine.git && cd flowengine'],
       ['2. Install', 'pnpm install'],
       ['3. Configure', 'cp .env.example .env  # add your DATABASE_URL and AI API keys'],
       ['4. Database', 'pnpm db:push && pnpm db:seed'],
@@ -93,7 +93,7 @@ export function DocsPage() {
       <div className="mb-8">
         <h1 className="text-3xl font-bold tracking-tight">Documentation</h1>
         <p className="mt-2 text-muted-foreground">
-          Everything you need to install, extend, and deploy FlowForge AI.
+          Everything you need to install, extend, and deploy FlowEngine AI.
         </p>
       </div>
 

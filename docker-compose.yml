@@ -1,18 +1,18 @@
 services:
   db:
     image: postgres:16-alpine
-    container_name: flowforge-db
+    container_name: flowengine-db
     restart: unless-stopped
     environment:
-      POSTGRES_USER: flowforge
-      POSTGRES_PASSWORD: flowforge
-      POSTGRES_DB: flowforge
+      POSTGRES_USER: flowengine
+      POSTGRES_PASSWORD: flowengine
+      POSTGRES_DB: flowengine
     ports:
       - '5432:5432'
     volumes:
-      - flowforge_pgdata:/var/lib/postgresql/data
+      - flowengine_pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ['CMD-SHELL', 'pg_isready -U flowforge']
+      test: ['CMD-SHELL', 'pg_isready -U flowengine']
       interval: 5s
       timeout: 5s
       retries: 10
@@ -21,13 +21,13 @@ services:
     build:
       context: .
       target: api
-    container_name: flowforge-api
+    container_name: flowengine-api
     restart: unless-stopped
     depends_on:
       db:
         condition: service_healthy
     environment:
-      DATABASE_URL: postgresql://flowforge:flowforge@db:5432/flowforge?schema=public
+      DATABASE_URL: postgresql://flowengine:flowengine@db:5432/flowengine?schema=public
       PORT: 4000
       NODE_ENV: production
       BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:-change-me-in-production}
@@ -45,7 +45,7 @@ services:
     build:
       context: .
       target: web
-    container_name: flowforge-web
+    container_name: flowengine-web
     restart: unless-stopped
     depends_on:
       - api
@@ -55,4 +55,4 @@ services:
       - '5173:5173'
 
 volumes:
-  flowforge_pgdata:
+  flowengine_pgdata:

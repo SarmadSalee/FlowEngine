@@ -26,9 +26,9 @@ const columns = [
   {
     title: 'Community',
     links: [
-      { label: 'GitHub', to: 'https://github.com/flowforge-ai/flowforge' },
-      { label: 'Discord', to: 'https://discord.gg/flowforge' },
-      { label: 'X / Twitter', to: 'https://twitter.com/flowforge_ai' },
+      { label: 'GitHub', to: 'https://github.com/flowengine-ai/flowengine' },
+      { label: 'Discord', to: 'https://discord.gg/flowengine' },
+      { label: 'X / Twitter', to: 'https://twitter.com/flowengine_ai' },
     ],
   },
 ];
@@ -40,14 +40,14 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
             <Link to="/" className="flex items-center gap-2 font-semibold">
-              <img src="/logo.png" alt="FlowForge AI" className="h-7 w-7 rounded-md object-contain" />
-              FlowForge AI
+              <img src="/logo.png" alt="FlowEngine AI" className="h-7 w-7 rounded-md object-contain" />
+              FlowEngine AI
             </Link>
             <p className="mt-4 max-w-xs text-sm text-muted-foreground">
               The largest open-source collection of AI automation templates for businesses.
             </p>
             <a
-              href="https://github.com/flowforge-ai/flowforge"
+              href="https://github.com/flowengine-ai/flowengine"
               target="_blank"
               rel="noreferrer"
               className="mt-6 inline-flex items-center gap-2 rounded-md border px-3 py-1.5 text-sm hover:bg-accent"
@@ -76,7 +76,7 @@ export function Footer() {
           ))}
         </div>
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t pt-6 text-sm text-muted-foreground sm:flex-row">
-          <p>© {new Date().getFullYear()} FlowForge AI · MIT License</p>
+          <p>© {new Date().getFullYear()} FlowEngine AI · MIT License</p>
           <div className="flex items-center gap-4">
             <Github className="h-4 w-4" />
             <Twitter className="h-4 w-4" />

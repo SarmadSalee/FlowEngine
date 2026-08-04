@@ -1,6 +1,6 @@
 # Examples
 
-Runnable examples using the FlowForge SDK and engine.
+Runnable examples using the flowengine SDK and engine.
 
 ## Prerequisites
 

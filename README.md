@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ FlowForge AI
+# ⚡ FlowEngine AI
 
 ### The largest open-source collection of **AI Automation Templates** for businesses
 
@@ -8,16 +8,16 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/contributing.md)
-[![CI](https://github.com/flowforge-ai/flowforge/actions/workflows/ci.yml/badge.svg)](https://github.com/flowforge-ai/flowforge/actions/workflows/ci.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/flowforge-ai/flowforge?style=social)](https://github.com/flowforge-ai/flowforge)
+[![CI](https://github.com/flowengine-ai/flowengine/actions/workflows/ci.yml/badge.svg)](https://github.com/flowengine-ai/flowengine/actions/workflows/ci.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/flowengine-ai/flowengine?style=social)](https://github.com/flowengine-ai/flowengine)
 
 </div>
 
 ---
 
-## What is FlowForge AI?
+## What is FlowEngine AI?
 
-FlowForge AI helps developers, agencies, and companies automate repetitive work with AI. It is a
+FlowEngine AI helps developers, agencies, and companies automate repetitive work with AI. It is a
 monorepo containing a **typed automation engine**, a **community marketplace of 50+ AI automation
 templates**, a **visual workflow builder**, and a **production-ready REST API + web app**.
 
@@ -36,11 +36,11 @@ and API calls** for you. Or pick from the catalog and install a template in one 
 
 ## 📸 Screenshots
 
-<img src="apps/web/public/Screenshot%202026-08-04%20150432.png" alt="FlowForge AI screenshot 1" width="600">
+<img src="apps/web/public/Screenshot%202026-08-04%20150432.png" alt="FlowEngine AI screenshot 1" width="600">
 
-<img src="apps/web/public/Screenshot%202026-08-04%20150511.png" alt="FlowForge AI screenshot 2" width="600">
+<img src="apps/web/public/Screenshot%202026-08-04%20150511.png" alt="FlowEngine AI screenshot 2" width="600">
 
-<img src="apps/web/public/Screenshot%202026-08-04%20150723.png" alt="FlowForge AI screenshot 3" width="600">
+<img src="apps/web/public/Screenshot%202026-08-04%20150723.png" alt="FlowEngine AI screenshot 3" width="600">
 
 ---
 
@@ -61,13 +61,13 @@ and API calls** for you. Or pick from the catalog and install a template in one 
 ## 🧭 Repository structure
 
 ```
-flowforge/
+flowengine/
 ├── apps/
 │   ├── web/                # React 19 + Vite + Tailwind + shadcn-style UI
 │   └── api/                # Express + Prisma + Better Auth REST API
 ├── packages/
 │   └── core/               # Types, template catalog, automation engine, AI adapters
-├── sdk/                    # TypeScript SDK (@flowforge/sdk)
+├── sdk/                    # TypeScript SDK (@flowengine/sdk)
 ├── templates/              # JSON template definitions (community)
 ├── docs/                   # Full documentation
 ├── examples/               # Runnable examples
@@ -88,8 +88,8 @@ flowforge/
 
 ```bash
 # 1. Clone
-git clone https://github.com/flowforge-ai/flowforge.git
-cd flowforge
+git clone https://github.com/flowengine-ai/flowengine.git
+cd flowengine
 
 # 2. Install dependencies
 pnpm install
@@ -146,13 +146,13 @@ docker compose -f docker-compose.prod.yml up -d --build
 ## 📦 SDK & CLI
 
 ```bash
-pnpm add @flowforge/sdk
+pnpm add @flowengine/sdk
 ```
 
 ```ts
-import { FlowForge } from '@flowforge/sdk';
+import { FlowEngine } from '@flowengine/sdk';
 
-const ff = new FlowForge({ apiUrl: 'http://localhost:4000', apiKey: process.env.FLOWFORGE_API_KEY });
+const ff = new FlowEngine({ apiUrl: 'http://localhost:4000', apiKey: process.env.FLOWENGINE_API_KEY });
 
 // List templates
 const templates = await ff.listTemplates({ category: 'Sales' });
@@ -200,7 +200,7 @@ The project is **100% open source (MIT)**. Revenue comes from services around it
 
 ## 📄 License
 
-[MIT](LICENSE) © FlowForge AI Contributors
+[MIT](LICENSE) © FlowEngine AI Contributors
 
 ---
 

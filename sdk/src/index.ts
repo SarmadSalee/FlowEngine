@@ -1,8 +1,8 @@
 /**
- * FlowForge AI — TypeScript SDK.
+ * FlowEngine AI — TypeScript SDK.
  *
- * Typed client for the FlowForge REST API. Zero-config friendly:
- * `new FlowForge({ apiUrl, apiKey })`.
+ * Typed client for the FlowEngine REST API. Zero-config friendly:
+ * `new FlowEngine({ apiUrl, apiKey })`.
  */
 
 import type {
@@ -10,9 +10,9 @@ import type {
   ExecutionResult,
   UsageStats,
   Workflow,
-} from '@flowforge/core';
+} from '@flowengine/core';
 
-export interface FlowForgeClientOptions {
+export interface FlowEngineClientOptions {
   apiUrl?: string;
   apiKey?: string;
   fetch?: typeof fetch;
@@ -30,23 +30,23 @@ export interface GenerateWorkflowResult {
   description?: string;
 }
 
-export class FlowForgeError extends Error {
+export class FlowEngineError extends Error {
   constructor(
     message: string,
     public readonly status: number,
     public readonly code?: string,
   ) {
     super(message);
-    this.name = 'FlowForgeError';
+    this.name = 'FlowEngineError';
   }
 }
 
-export class FlowForge {
+export class FlowEngine {
   private readonly apiUrl: string;
   private readonly apiKey?: string;
   private readonly fetchFn: typeof fetch;
 
-  constructor(options: FlowForgeClientOptions = {}) {
+  constructor(options: FlowEngineClientOptions = {}) {
     this.apiUrl = (options.apiUrl ?? 'http://localhost:4000').replace(/\/$/, '');
     this.apiKey = options.apiKey;
     this.fetchFn = options.fetch ?? (globalThis.fetch as typeof fetch);
@@ -69,7 +69,7 @@ export class FlowForge {
       } catch {
         /* ignore body parse errors */
       }
-      throw new FlowForgeError(detail.error ?? `Request failed with status ${response.status}`, response.status, detail.code);
+      throw new FlowEngineError(detail.error ?? `Request failed with status ${response.status}`, response.status, detail.code);
     }
 
     return (await response.json()) as T;
@@ -167,6 +167,6 @@ export class FlowForge {
   }
 }
 
-export const createClient = (options?: FlowForgeClientOptions) => new FlowForge(options);
+export const createClient = (options?: FlowEngineClientOptions) => new FlowEngine(options);
 
-export default FlowForge;
+export default FlowEngine;

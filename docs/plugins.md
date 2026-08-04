@@ -1,18 +1,18 @@
 # Plugin Development
 
-FlowForge plugins extend the platform with **custom node types** (builder palette)
+flowengine plugins extend the platform with **custom node types** (builder palette)
 and **custom executors** (runtime). Plugins are plain objects with a `setup`
 hook that receives a context.
 
 ## Creating a plugin
 
 ```ts
-import { createPluginManager, type FlowForgePlugin } from '@flowforge/core';
+import { createPluginManager, type flowenginePlugin } from '@flowengine/core';
 
-const slackPlugin: FlowForgePlugin = {
-  name: '@flowforge/slack',
+const slackPlugin: flowenginePlugin = {
+  name: '@flowengine/slack',
   version: '0.1.0',
-  description: 'Slack nodes for FlowForge',
+  description: 'Slack nodes for flowengine',
   setup(ctx) {
     ctx.registerNode({
       type: 'slackMessage',
@@ -52,7 +52,7 @@ const slackPlugin: FlowForgePlugin = {
 ## Registering plugins with the engine
 
 ```ts
-import { createEngine, createPluginManager } from '@flowforge/core';
+import { createEngine, createPluginManager } from '@flowengine/core';
 
 const executorRegistry = new Map();
 
@@ -108,6 +108,6 @@ interface NodeExecutor {
 ## Shipping a community plugin
 
 1. Create a folder under `community/` with your package.
-2. Publish it to npm as `@flowforge/<name>`.
+2. Publish it to npm as `@flowengine/<name>`.
 3. Add a README with setup steps.
 4. Open a PR to add it to the plugin registry docs.

@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import type { Request, Response } from 'express';
 import { prisma } from '../lib/prisma.js';
-import { countTemplates } from '@flowforge/core';
+import { countTemplates } from '@flowengine/core';
 
 export const usageRouter: Router = Router();
 

@@ -1,5 +1,5 @@
 name: Pull Request Template
-description: Standard PR description for FlowForge AI
+description: Standard PR description for flowengine AI
 title: ''
 labels: []
 assignees: []
@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for contributing to FlowForge AI! Please keep PRs focused and run `pnpm typecheck` and `pnpm test` before submitting.
+        Thanks for contributing to flowengine AI! Please keep PRs focused and run `pnpm typecheck` and `pnpm test` before submitting.
   - type: textarea
     id: summary
     attributes:
