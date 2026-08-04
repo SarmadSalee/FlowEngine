@@ -34,6 +34,16 @@ and API calls** for you. Or pick from the catalog and install a template in one 
 
 ---
 
+## 📸 Screenshots
+
+<img src="apps/web/public/Screenshot%202026-08-04%20150432.png" alt="FlowForge AI screenshot 1" width="600">
+
+<img src="apps/web/public/Screenshot%202026-08-04%20150511.png" alt="FlowForge AI screenshot 2" width="600">
+
+<img src="apps/web/public/Screenshot%202026-08-04%20150723.png" alt="FlowForge AI screenshot 3" width="600">
+
+---
+
 ## ✨ Features
 
 | Area | What you get |
